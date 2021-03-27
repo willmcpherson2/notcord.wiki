@@ -20,11 +20,15 @@ Send a GET request:
 curl -i http://localhost:8000
 ```
 
-#### Signup
+### Signup
 
-URL: `/signup`
+URL:
 
-Method: `POST`
+`/signup`
+
+Method:
+
+`POST`
 
 JSON:
 
@@ -43,11 +47,15 @@ Side-effects:
 
 Upon success, adds the username and password to the User table.
 
-#### Login
+### Login
 
-URL: `/login`
+URL:
 
-Method: `POST`
+`/login`
+
+Method:
+
+`POST`
 
 JSON:
 
@@ -71,7 +79,7 @@ which cannot be manufactured or inspected.
 
 ## SQLite Tables
 
-#### User
+### User
 
 ```
 username: TEXT NOT NULL
