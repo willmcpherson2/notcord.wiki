@@ -2,8 +2,9 @@
 
 ## Server
 
-The server takes HTTP requests with JSON data. Remember that HTTP requests can
-come from anywhere! You cannot rely on client-side validation.
+The server takes requests and sends responses with JSON data. Remember that
+HTTP requests can come from anywhere! You cannot rely on client-side
+validation.
 
 You can use cURL to send requests from the command line.
 
@@ -34,9 +35,13 @@ JSON:
 }
 ```
 
+Returns:
+
+`"Ok"` or `"UserAlreadyExists"`
+
 Side-effects:
 
-Adds the username and password to the User table.
+Upon success, adds the username and password to the User table.
 
 #### Login
 
@@ -52,6 +57,10 @@ JSON:
     "password_hash": 123
 }
 ```
+
+Returns:
+
+`"Ok"` or `"UserDoesNotExist"`
 
 Side-effects:
 
