@@ -2,9 +2,9 @@
 
 ## Server
 
-The server takes requests and sends responses with JSON data. Remember that
-HTTP requests can come from anywhere! You cannot rely on client-side
-validation.
+The server takes requests and sends responses of different Content-Types
+(usually JSON). Remember that HTTP requests can come from anywhere! You cannot
+rely on client-side validation.
 
 You can use cURL to send requests from the command line.
 
@@ -30,7 +30,11 @@ Method:
 
 `POST`
 
-JSON:
+Content-Type:
+
+`application/json`
+
+Body:
 
 ```
 {
@@ -39,7 +43,11 @@ JSON:
 }
 ```
 
-Returns:
+Return Content-Type:
+
+`application/json`
+
+Return body:
 
 `"Ok"` or `"UserAlreadyExists"`
 
@@ -57,7 +65,11 @@ Method:
 
 `POST`
 
-JSON:
+Content-Type:
+
+`application/json`
+
+Body:
 
 ```
 {
@@ -66,7 +78,11 @@ JSON:
 }
 ```
 
-Returns:
+Return Content-Type:
+
+`application/json`
+
+Return body:
 
 `"Ok"` or `"UserDoesNotExist"`
 
@@ -77,6 +93,66 @@ cookie with the name `username` and value of the username. This is a [private
 cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
 which cannot be manufactured or inspected.
 
+### Set Avatar
+
+URL:
+
+`/set_avatar`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`image/png`
+
+Body:
+
+A PNG file. This is *not* validated.
+
+Return Content-Type:
+
+`application/json`
+
+Return body:
+
+`"Ok"` or `"NotLoggedIn"`
+
+Side-effects:
+
+If a user is logged in via cookies, this will update their avatar in the database.
+
+### Get Avatar
+
+URL:
+
+`/get_avatar`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"bob"
+```
+
+Return Content-Type:
+
+`image/png`
+
+Return body:
+
+The specified user's avatar (which may be the default), or the default avatar if
+the user doesn't exist. The returned image might not be a valid PNG, since the
+server doesn't validate it.
+
 ## SQLite Tables
 
 ### User
@@ -84,4 +160,5 @@ which cannot be manufactured or inspected.
 ```
 username: TEXT NOT NULL
 password_hash: TEXT NOT NULL
+avatar: BLOB NOT NULL
 ```
