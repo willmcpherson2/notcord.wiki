@@ -11,7 +11,7 @@ You can use cURL to send requests from the command line.
 Send a POST request with some JSON:
 
 ```
-curl -i -X POST -d '{"username": "bob", "password_hash": 123}' http://localhost:8000/signup
+curl -i -X POST -d '{"username": "bob", "password_hash": "4c01fb3a1"}' http://localhost:8000/signup
 ```
 
 Send a GET request:
@@ -35,7 +35,7 @@ JSON:
 ```
 {
     "username": "bob",
-    "password_hash": 123
+    "password_hash": "4c01fb3a1"
 }
 ```
 
@@ -62,7 +62,7 @@ JSON:
 ```
 {
     "username": "bob",
-    "password_hash": 123
+    "password_hash": "4c01fb3a1"
 }
 ```
 
@@ -83,5 +83,5 @@ which cannot be manufactured or inspected.
 
 ```
 username: TEXT NOT NULL
-password_hash: INTEGER
+password_hash: TEXT NOT NULL
 ```
