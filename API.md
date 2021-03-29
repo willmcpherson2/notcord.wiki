@@ -6,20 +6,6 @@ The server takes requests and sends responses of different Content-Types
 (usually JSON). Remember that HTTP requests can come from anywhere! You cannot
 rely on client-side validation.
 
-You can use cURL to send requests from the command line.
-
-Send a POST request with some JSON:
-
-```
-curl -i -X POST -d '{"username": "bob", "password": "abc"}' http://localhost:8000/signup
-```
-
-Send a GET request:
-
-```
-curl -i http://localhost:8000
-```
-
 ---
 
 ### Signup
@@ -162,6 +148,24 @@ Return body:
 The specified user's avatar (which may be the default), or the default avatar if
 the user doesn't exist. The returned image might not be a valid PNG, since the
 server doesn't validate it.
+
+---
+
+### Using cURL
+
+You can use cURL to send requests from the command line.
+
+Send a POST request with some JSON:
+
+```
+curl -i -X POST -d '{"username": "bob", "password": "abc"}' http://localhost:8000/signup
+```
+
+Send a GET request:
+
+```
+curl -i http://localhost:8000
+```
 
 ## SQLite Tables
 
