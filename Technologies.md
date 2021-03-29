@@ -91,6 +91,12 @@ support](https://api.rocket.rs/v0.4/rocket_contrib/databases/index.html#database
 Serde is a crate for serialising and deserialising Rust types. For example, it
 allows you to convert between a Rust struct and a JSON string.
 
+### Bcrypt
+
+Bcrypt is a crate implementing the bcrypt password-hashing algorithm.
+
+[bcrypt docs](https://docs.rs/bcrypt/0.9.0/bcrypt/index.html)
+
 ## Frontend
 
 TODO
