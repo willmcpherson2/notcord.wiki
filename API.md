@@ -161,6 +161,12 @@ Send a POST request with some JSON:
 curl -i -X POST -d '{"username": "bob", "password": "abc"}' http://localhost:8000/signup
 ```
 
+Specifiy a cookies file:
+
+```
+curl -i -c cookies.txt -b cookies.txt -X POST -d '{"username": "bob", "password": "abc"}' http://localhost:8000/login
+```
+
 Send a GET request:
 
 ```
