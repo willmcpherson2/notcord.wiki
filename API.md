@@ -20,6 +20,8 @@ Send a GET request:
 curl -i http://localhost:8000
 ```
 
+---
+
 ### Signup
 
 URL:
@@ -55,6 +57,8 @@ Side-effects:
 
 Upon success, adds the username and password (as password\_hash) to the User
 table.
+
+---
 
 ### Login
 
@@ -95,6 +99,8 @@ is a [private
 cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
 which cannot be manufactured or inspected.
 
+---
+
 ### Set Avatar
 
 URL:
@@ -124,6 +130,8 @@ Return body:
 Side-effects:
 
 If a user is logged in via cookies, this will update their avatar in the database.
+
+---
 
 ### Get Avatar
 
