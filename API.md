@@ -11,7 +11,7 @@ You can use cURL to send requests from the command line.
 Send a POST request with some JSON:
 
 ```
-curl -i -X POST -d '{"username": "bob", "password_hash": "4c01fb3a1"}' http://localhost:8000/signup
+curl -i -X POST -d '{"username": "bob", "password": "abc"}' http://localhost:8000/signup
 ```
 
 Send a GET request:
@@ -39,7 +39,7 @@ Body:
 ```
 {
     "username": "bob",
-    "password_hash": "4c01fb3a1"
+    "password": "abc"
 }
 ```
 
@@ -53,7 +53,8 @@ Return body:
 
 Side-effects:
 
-Upon success, adds the username and password to the User table.
+Upon success, adds the username and password (as password\_hash) to the User
+table.
 
 ### Login
 
@@ -74,7 +75,7 @@ Body:
 ```
 {
     "username": "bob",
-    "password_hash": "4c01fb3a1"
+    "password": "abc"
 }
 ```
 
@@ -88,8 +89,9 @@ Return body:
 
 Side-effects:
 
-If the username and password match a row in the User table, this request adds a
-cookie with the name `username` and value of the username. This is a [private
+If the username and password (after hashing) match a row in the User table, this
+request adds a cookie with the name `username` and value of the username. This
+is a [private
 cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
 which cannot be manufactured or inspected.
 
