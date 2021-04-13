@@ -41,7 +41,7 @@ Return body:
 
 Side-effects:
 
-Upon success, adds the username and password (as password\_hash) to the User
+Upon success, adds the username and password (as password\_hash) to the users
 table.
 
 ---
@@ -79,9 +79,9 @@ Return body:
 
 Side-effects:
 
-If the username and password (after hashing) match a row in the User table, this
-request adds a cookie with the name `username` and value of the username. This
-is a [private
+If the username and password (after hashing) match a row in the users table,
+this request adds a cookie with the name `username` and value of the username.
+This is a [private
 cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
 which cannot be manufactured or inspected.
 
@@ -175,7 +175,7 @@ curl -i http://localhost:8000
 
 ## SQLite Tables
 
-### User
+### users
 
 ```
 username: TEXT NOT NULL
