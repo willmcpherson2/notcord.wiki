@@ -31,11 +31,11 @@ Body:
 }
 ```
 
-Return Content-Type:
+Response Content-Type:
 
 `application/json`
 
-Return body:
+Response body:
 
 `"Ok"` or `"UserAlreadyExists"`
 
@@ -69,11 +69,11 @@ Body:
 }
 ```
 
-Return Content-Type:
+Response Content-Type:
 
 `application/json`
 
-Return body:
+Response body:
 
 `"Ok"` or `"UserDoesNotExist"`
 
@@ -105,11 +105,11 @@ Body:
 
 A PNG file. This is *not* validated.
 
-Return Content-Type:
+Response Content-Type:
 
 `application/json`
 
-Return body:
+Response body:
 
 `"Ok"` or `"NotLoggedIn"`
 
@@ -139,11 +139,11 @@ Body:
 "bob"
 ```
 
-Return Content-Type:
+Response Content-Type:
 
 `image/png`
 
-Return body:
+Response body:
 
 The specified user's avatar (which may be the default), or the default avatar if
 the user doesn't exist. The returned image might not be a valid PNG, since the
@@ -171,11 +171,11 @@ Body:
 "my\_group"
 ```
 
-Return Content-Type:
+Response Content-Type:
 
 `application/json`
 
-Return body:
+Response body:
 
 `"Ok"` or `"NotLoggedIn"`
 
