@@ -80,8 +80,8 @@ Return body:
 Side-effects:
 
 If the username and password (after hashing) match a row in the users table,
-this request adds a cookie with the name `username` and value of the username.
-This is a [private
+this request adds a cookie with the name `user_id` and value of the user's id
+(ROWID).  This is a [private
 cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
 which cannot be manufactured or inspected.
 
