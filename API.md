@@ -168,7 +168,7 @@ Content-Type:
 Body:
 
 ```
-"my\_group"
+"my_group"
 ```
 
 Response Content-Type:
