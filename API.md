@@ -151,6 +151,42 @@ server doesn't validate it.
 
 ---
 
+### Add Group
+
+URL:
+
+`/add_group`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"my\_group"
+```
+
+Return Content-Type:
+
+`application/json`
+
+Return body:
+
+`"Ok"` or `"NotLoggedIn"`
+
+Side-effects:
+
+Adds a group to the `groups` table, where the `name` of the group is the name
+supplied in the JSON request and the `admin_id` is the user ID of the logged-in
+user.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
@@ -181,4 +217,12 @@ curl -i http://localhost:8000
 username: TEXT NOT NULL
 password_hash: TEXT NOT NULL
 avatar: BLOB NOT NULL
+```
+
+### groups
+
+```
+name TEXT NOT NULL
+admin_id INTEGER NOT NULL
+FOREIGN KEY (admin_id) REFERENCES users (ROWID) ON DELETE CASCADE
 ```
