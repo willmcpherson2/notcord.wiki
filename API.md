@@ -177,13 +177,64 @@ Response Content-Type:
 
 Response body:
 
-`"Ok"` or `"NotLoggedIn"`
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupAlreadyExists"` if a group with the specified name already exists.
+
+`"Ok"` if the group was successfully created.
 
 Side-effects:
 
 Adds a group to the `groups` table, where the `name` of the group is the name
-supplied in the JSON request and the `admin_id` is the user ID of the logged-in
-user.
+supplied in the JSON request. The logged-in user will be added to the group as
+an admin.
+
+---
+
+### Add User To Group
+
+URL:
+
+`/add_user_to_group`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "username": "bob",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
+
+`"UserDoesNotExist"` if the username does not exist.
+
+`"UserAlreadyInGroup"` if the user is already in the group.
+
+`"Ok"` if the user was successfully added to the group.
+
+Side-effects:
+
+Adds the user to the group as a non-admin.
 
 ---
 
@@ -214,15 +265,24 @@ curl -i http://localhost:8000
 ### users
 
 ```
-username: TEXT NOT NULL
-password_hash: TEXT NOT NULL
-avatar: BLOB NOT NULL
+username TEXT NOT NULL UNIQUE
+password_hash TEXT NOT NULL
+avatar BLOB NOT NULL
 ```
 
 ### groups
 
 ```
-name TEXT NOT NULL
-admin_id INTEGER NOT NULL
-FOREIGN KEY (admin_id) REFERENCES users (ROWID) ON DELETE CASCADE
+name TEXT NOT NULL UNIQUE
+```
+
+### group\_members
+
+```
+user_id INTEGER NOT NULL
+group_id INTEGER NOT NULL
+is_admin INTEGER NOT NULL
+PRIMARY KEY (user_id, group_id)
+FOREIGN KEY (user_id) REFERENCES users (ROWID) ON DELETE CASCADE
+FOREIGN KEY (group_id) REFERENCES groups (ROWID) ON DELETE CASCADE
 ```
