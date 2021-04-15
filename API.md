@@ -305,30 +305,3 @@ Send a GET request:
 ```
 curl -i http://localhost:8000
 ```
-
-## SQLite Tables
-
-### users
-
-```
-username TEXT NOT NULL UNIQUE
-password_hash TEXT NOT NULL
-avatar BLOB NOT NULL
-```
-
-### groups
-
-```
-name TEXT NOT NULL UNIQUE
-```
-
-### group\_members
-
-```
-user_id INTEGER NOT NULL
-group_id INTEGER NOT NULL
-is_admin INTEGER NOT NULL
-PRIMARY KEY (user_id, group_id)
-FOREIGN KEY (user_id) REFERENCES users (ROWID) ON DELETE CASCADE
-FOREIGN KEY (group_id) REFERENCES groups (ROWID) ON DELETE CASCADE
-```
