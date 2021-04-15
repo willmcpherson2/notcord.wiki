@@ -236,6 +236,8 @@ Side-effects:
 
 Adds the user to the group as a non-admin.
 
+---
+
 ### Get Users In Group
 
 URL:
