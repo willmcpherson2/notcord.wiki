@@ -270,6 +270,47 @@ Response body:
 
 ---
 
+### Add Channel To Group
+
+URL:
+
+`/add_channel_to_group`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "channel_name": "my_channel",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
+
+`"ChannelAlreadyExists"` if the channel in the group already exists.
+
+`"Ok"` if the channel was successfully created.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
