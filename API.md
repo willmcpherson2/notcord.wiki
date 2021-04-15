@@ -39,11 +39,6 @@ Response body:
 
 `"Ok"` or `"UserAlreadyExists"`
 
-Side-effects:
-
-Upon success, adds the username and password (as password\_hash) to the users
-table.
-
 ---
 
 ### Login
@@ -77,14 +72,6 @@ Response body:
 
 `"Ok"` or `"UserDoesNotExist"`
 
-Side-effects:
-
-If the username and password (after hashing) match a row in the users table,
-this request adds a cookie with the name `user_id` and value of the user's id
-(ROWID).  This is a [private
-cookie](https://api.rocket.rs/v0.4/rocket/http/enum.Cookies.html#private-cookies)
-which cannot be manufactured or inspected.
-
 ---
 
 ### Set Avatar
@@ -112,10 +99,6 @@ Response Content-Type:
 Response body:
 
 `"Ok"` or `"NotLoggedIn"`
-
-Side-effects:
-
-If a user is logged in via cookies, this will update their avatar in the database.
 
 ---
 
@@ -183,12 +166,6 @@ Response body:
 
 `"Ok"` if the group was successfully created.
 
-Side-effects:
-
-Adds a group to the `groups` table, where the `name` of the group is the name
-supplied in the JSON request. The logged-in user will be added to the group as
-an admin.
-
 ---
 
 ### Add User To Group
@@ -231,10 +208,6 @@ Response body:
 `"UserAlreadyInGroup"` if the user is already in the group.
 
 `"Ok"` if the user was successfully added to the group.
-
-Side-effects:
-
-Adds the user to the group as a non-admin.
 
 ---
 
