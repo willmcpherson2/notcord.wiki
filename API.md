@@ -236,6 +236,36 @@ Side-effects:
 
 Adds the user to the group as a non-admin.
 
+### Get Users In Group
+
+URL:
+
+`/get_users_in_group`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"my_group"
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`["bob", "rob", "alice"]` if the group exists.
+
 ---
 
 ### Using cURL
