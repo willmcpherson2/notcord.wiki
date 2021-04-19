@@ -332,6 +332,28 @@ Response body:
 
 ---
 
+### Get Groups For User
+
+URL:
+
+`/get_groups_for_user`
+
+Method:
+
+`POST`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`["my_group1", "my_group2"]` if the user is logged in.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
