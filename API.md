@@ -354,6 +354,49 @@ Response body:
 
 ---
 
+### Get Users In Channel
+
+URL:
+
+`/get_users_in_channel`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "channel_name": "my_channel",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the specified group doesn't exist.
+
+`"UserNotInGroup"` if the user is not in the specified group.
+
+`"ChannelDoesNotExist"` if the specified channel doesn't exists.
+
+`"UserNotInChannel"` if the user is not in the specified channel.
+
+`["bob", "rob", "alice"]` upon success.
+
+---
+
 ### Get Channels In Group
 
 URL:
