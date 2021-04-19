@@ -354,11 +354,11 @@ Response body:
 
 ---
 
-### Get Channels In Group For User
+### Get Channels In Group
 
 URL:
 
-`/get_channels_in_group_for_user`
+`/get_channels_in_group`
 
 Method:
 
