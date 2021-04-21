@@ -74,6 +74,28 @@ Response body:
 
 ---
 
+### Get Username
+
+URL:
+
+`/get_username`
+
+Method:
+
+`POST`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"bob"` upon success.
+
+---
+
 ### Set Avatar
 
 URL:
