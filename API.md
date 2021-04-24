@@ -190,11 +190,11 @@ Response body:
 
 ---
 
-### Add User To Group
+### Invite User To Group
 
 URL:
 
-`/add_user_to_group`
+`/invite_user_to_group`
 
 Method:
 
@@ -229,7 +229,7 @@ Response body:
 
 `"UserAlreadyInGroup"` if the user is already in the group.
 
-`"Ok"` if the user was successfully added to the group.
+`"Ok"` if the user was successfully invited to the group.
 
 ---
 
