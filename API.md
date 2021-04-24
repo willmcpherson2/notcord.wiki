@@ -557,6 +557,64 @@ Response body:
 
 ---
 
+### Get Messages
+
+URL:
+
+`/get_messages`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "channel_name": "channel1",
+    "group_name": "group1"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group doesn't exist.
+
+`"UserNotInGroup"` if the user is not in the group.
+
+`"ChannelDoesNotExist"` if the channel doesn't exist.
+
+`"UserNotInChannel"` if the user is not in the channel.
+
+```
+[
+    {
+        "message": "hello",
+        "time": "2021-04-24 08:14:36",
+        "username": "bob"
+    },
+    {
+        "message": "goodbye",
+        "time": "2021-04-24 08:14:46",
+        "username": "bob"
+    }
+]
+```
+
+...upon success. `time` is in UTC.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
