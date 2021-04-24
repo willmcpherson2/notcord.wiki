@@ -513,6 +513,50 @@ Response body:
 
 ---
 
+### Send Message
+
+URL:
+
+`/send_message`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "group_name": "group1",
+    "channel_name": "channel1",
+    "message": "hello"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group doesn't exist.
+
+`"ChannelDoesNotExist"` if the channel doesn't exist.
+
+`"UserNotInGroup"`if the user is not in the group.
+
+`"UserNotInChannel"` if the user is not in the channel.
+
+`"Ok"` upon success.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
