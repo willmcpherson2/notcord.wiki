@@ -233,6 +233,28 @@ Response body:
 
 ---
 
+### Get Invites
+
+URL:
+
+`/get_invites`
+
+Method:
+
+`POST`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`["group1", "group2"]` upon success.
+
+---
+
 ### Get Users In Group
 
 URL:
