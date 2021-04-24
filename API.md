@@ -255,6 +255,42 @@ Response body:
 
 ---
 
+### Accept Invite
+
+URL:
+
+`/accept_invite`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"group1"
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group doesn't exist.
+
+`"InviteDoesNotExist"` if the user was not invited to the group.
+
+`"Ok"` upon success.
+
+---
+
 ### Get Users In Group
 
 URL:
