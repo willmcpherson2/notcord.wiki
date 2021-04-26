@@ -229,6 +229,8 @@ Response body:
 
 `"UserAlreadyInGroup"` if the user is already in the group.
 
+`"UserAlreadyInvited"` if the user already has a pending invite to the group.
+
 `"Ok"` if the user was successfully invited to the group.
 
 ---
@@ -317,7 +319,11 @@ Response Content-Type:
 
 Response body:
 
+`"NotLoggedIn"` if no user is logged in.
+
 `"GroupDoesNotExist"` if the group name does not exist.
+
+`"UserNotInGroup"` if the user is not in the group.
 
 `["bob", "rob", "alice"]` if the group exists.
 
