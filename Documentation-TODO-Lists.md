@@ -54,3 +54,34 @@ if (res === "Ok") {
   console.log(res)
 }
 ```
+
+# VS Code Extention
+I highly recommend the VS Code Extension `TODO Tree` [seen here](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree). This is great because you can have custom colours. I have currently setup my todo tree with these colours and colour highlighting because it is much easier to see and worth with. I also have the TODO Tree List of items on my sidebar in the `Folder View`. If you want the same settings as me, copy this into the `settings.json` file:
+```json
+"todo-tree.highlights.useColourScheme": true,
+"todo-tree.general.tags": [
+    "BUG",
+    "FIXME",
+    "TODO",
+    "FEATURE"
+],
+"todo-tree.highlights.backgroundColourScheme": [
+    "red",
+    "orange",
+    "green",
+    "blue",
+    "indigo",
+    "violet"
+],
+"todo-tree.highlights.customHighlight": {
+    "BUG": {
+        "icon": "bug"
+    },
+    "FIXME": {
+        "icon": "flame"
+    },
+    "FEATURE": {
+        "icon": "star"
+    }
+}
+```
