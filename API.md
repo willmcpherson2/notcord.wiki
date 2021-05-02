@@ -434,6 +434,47 @@ Response body:
 
 ---
 
+### Remove Channel From Group
+
+URL:
+
+`/remove_channel_from_group`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "channel_name": "my_channel",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
+
+`"ChannelDoesNotExists"` if the channel does not exists.
+
+`"Ok"` if the channel was successfully created.
+
+---
+
 ### Add User To Channel
 
 URL:
