@@ -482,6 +482,54 @@ Response body:
 
 ---
 
+### Remove User From Channel
+
+URL:
+
+`/removw_user_from_channel`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "username": "bob",
+    "group_name": "my_group",
+    "channel_name": "my_channel"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
+
+`"ChannelDoesNotExist"` if the channel in the group does not exist.
+
+`"UserDoesNotExist"` if the user does not exist.
+
+`"UserNotInGroup"` if the user is not in the group where the channel is.
+
+`"UserNotInChannel"` if the user is not in the channel.
+
+`"Ok"` if the channel was successfully created.
+
+---
+
 ### Get Users In Channel
 
 URL:
