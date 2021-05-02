@@ -293,6 +293,48 @@ Response body:
 
 ---
 
+### Remove User From Group
+
+URL:
+
+`/remove_user_from_group`
+
+Method:
+
+'POST'
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "username": "bob",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"GroupDoesNotExist"` if the group name does not exist.
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group and user is not attempting to delete themselves.
+
+`"UserDoesNotExist"` if the username does not exist.
+
+`"UserNotInGroup"` if the user is not already in group.
+
+`"Ok"` if the user was successfully invited to the group.
+---
+
 ### Get Users In Group
 
 URL:
