@@ -326,7 +326,7 @@ Response body:
 
 `"GroupDoesNotExist"` if the group name does not exist.
 
-`"PermissionDenied"` if the logged-in user is not the admin of the specified group and user is not attempting to delete themselves.
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group and logged-in user is not attempting to delete themselves.
 
 `"UserDoesNotExist"` if the username does not exist.
 
