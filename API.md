@@ -527,7 +527,7 @@ Response body:
 
 URL:
 
-`/removw_user_from_channel`
+`/remove_user_from_channel`
 
 Method:
 
