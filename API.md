@@ -73,6 +73,29 @@ Response body:
 `"Ok"` or `"UserDoesNotExist"`
 
 ---
+### Logout
+
+URL:
+
+`/logout`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"Ok"` or `"NotLoggedIn"`
+
+---
 
 ### Get Username
 
