@@ -834,7 +834,7 @@ Body:
     "response": true
 }
 ```
-the "response" is a boolean value that determine if request is accepted or delcined
+the "response" is a boolean value that determine if request is accepted or declined
 
 
 Response Content-Type:
