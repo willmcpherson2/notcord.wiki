@@ -801,6 +801,8 @@ Response Content-Type:
 
 Response body:
 
+`"NotLoggedIn"` if not logged in.
+
 `"UserDoesNotExist"` if the target user doesn't exist.
 
 `"CannotBeOwnFriend"` if you attempt to send a friend request to yourself
@@ -843,9 +845,11 @@ Response Content-Type:
 
 Response body:
 
+`"NotLoggedIn"` if not logged in.
+
 `"UserDoesNotExist"` if the target user doesn't exist.
 
-`"InviteDoesntExists"` if a friend request between you and the target user already exist in either direction.
+`"InviteDoesNotExist"` if a friend request between you and the target user already exist in either direction.
 
 `"Ok"` upon success.
 
