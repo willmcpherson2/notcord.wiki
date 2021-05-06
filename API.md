@@ -809,6 +809,45 @@ Response body:
 
 `"FriendshipAlreadyExists"` if you are already friends with the target user
 
+`"Ok"` upon success.
+
+---
+### Process Friend Request
+
+URL:
+
+`/process_friend_request`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "username": "bob",
+    "response": true
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"UserDoesNotExist"` if the target user doesn't exist.
+
+`"InviteDoesntExists"` if a friend request between you and the target user already exist in either direction.
+
+`"Ok"` upon success.
+
+---
 ### Using cURL
 
 You can use cURL to send requests from the command line.
