@@ -775,6 +775,40 @@ Response body:
 
 ---
 
+### Add Friend Request
+
+URL:
+
+`/add_friend_request`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"bob"
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"UserDoesNotExist"` if the target user doesn't exist.
+
+`"CannotBeOwnFriend"` if you attempt to send a friend request to yourself
+
+`"InviteAlreadyExists"` if a friend request between you and the target user already exist in either direction.
+
+`"FriendshipAlreadyExists"` if you are already friends with the target user
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
