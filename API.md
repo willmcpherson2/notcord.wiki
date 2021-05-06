@@ -734,10 +734,7 @@ Content-Type:
 Body:
 
 ```
-{
-    "channel_name": "channel1",
-    "group_name": "group1"
-}
+"bob"
 ```
 
 Response Content-Type:
@@ -748,30 +745,41 @@ Response body:
 
 `"NotLoggedIn"` if no user is logged in.
 
-`"GroupDoesNotExist"` if the group doesn't exist.
+`"UserDoesNotExist"` if the target user doesn't exist.
 
-`"UserNotInGroup"` if the user is not in the group.
+`"CannotBeOwnFriend"` if you attempt to send a friend request to yourself
 
-`"ChannelDoesNotExist"` if the channel doesn't exist.
+`"InviteAlreadyExists"` if a friend request between you and the target user already exist in either direction.
 
-`"UserNotInChannel"` if the user is not in the channel.
+`"FriendshipAlreadyExists"` if you are already friends with the target user
+
+---
+
+### Add Friend Request
+
+URL:
+
+`/add_friend_request`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
 
 ```
-[
-    {
-        "message": "hello",
-        "time": "2021-04-24 08:14:36",
-        "username": "bob"
-    },
-    {
-        "message": "goodbye",
-        "time": "2021-04-24 08:14:46",
-        "username": "bob"
-    }
-]
+{
+    "channel_name": "channel1",
+    "group_name": "group1"
+}
 ```
+---
 
-...upon success. `time` is in UTC.
+### Process Friend Request
 
 ---
 
