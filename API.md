@@ -886,6 +886,28 @@ Response body:
 `"Ok"` friendship deleted.
 
 ---
+
+### Get FriendsFor User
+
+URL:
+
+`/get_friends_for_user`
+
+Method:
+
+`POST`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`["friend1", "friend2"]` if the user is logged in.
+
+---
 ### Using cURL
 
 You can use cURL to send requests from the command line.
