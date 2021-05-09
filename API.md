@@ -854,6 +854,38 @@ Response body:
 `"Ok"` upon success.
 
 ---
+### Delete Friendship
+
+URL:
+
+`/delete_friendship`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"bob"
+```
+
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` user is not logged in.
+
+`"Ok"` friendship deleted.
+
+---
 ### Using cURL
 
 You can use cURL to send requests from the command line.
