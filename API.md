@@ -179,6 +179,37 @@ server doesn't validate it.
 
 ---
 
+### Is Group Admin
+
+URL:
+
+`/is_group_admin`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"my_group"
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
+'"Ok"' if logged in user is admin of specified group
+
+---
+
 ### Add Group
 
 URL:
