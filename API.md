@@ -360,6 +360,7 @@ Response body:
 `"UserNotInGroup"` if the user is not already in group.
 
 `"Ok"` if the user was successfully invited to the group.
+
 ---
 
 ### Get Users In Group
