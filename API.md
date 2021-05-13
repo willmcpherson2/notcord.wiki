@@ -284,7 +284,7 @@ Response body:
 
 URL:
 
-`/accept_invite`
+`/process_group_invite`
 
 Method:
 
@@ -297,7 +297,10 @@ Content-Type:
 Body:
 
 ```
-"group1"
+{
+    "group_name": "my_group",
+    "response": true
+}
 ```
 
 Response Content-Type:
