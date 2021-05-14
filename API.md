@@ -196,7 +196,10 @@ Content-Type:
 Body:
 
 ```
-"my_group"
+{
+    "username": "bob",
+    "group_name": "my_group"
+}
 ```
 
 Response Content-Type:
@@ -204,9 +207,13 @@ Response Content-Type:
 `application/json`
 
 Response body:
-
-`"PermissionDenied"` if the logged-in user is not the admin of the specified group.
-'"Ok"' if logged in user is admin of specified group
+`"NotLoggedIn"` if there is no logged in user.
+`"UserDoesNotExist"` if the sent user does not exist.
+`"GroupDoesNotExist"` if the sent groupdoes not exist.
+`"UserNotInGroup"` if the sent groupdoes not exist.
+`"PermissionDenied"` if the logged-in user is not member of the specified group.
+'true' if sent user is admin of specified group
+'false' if sent user is not admin of specified group
 
 ---
 
