@@ -951,6 +951,46 @@ Response body:
 `["friend1", "friend2"]` if the user is logged in.
 
 ---
+
+### Send Friend Message
+
+URL:
+
+`/send_friend_message`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "friend": "friend_name",
+    "message": "hello"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"UserDoesNotExist"` if the friend does not exist.
+
+`"FriendshipDoesntExist"` if you have no friends with that name.
+
+`"Ok"` upon success.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
