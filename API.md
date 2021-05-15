@@ -930,7 +930,7 @@ Response body:
 
 ---
 
-### Get FriendsFor User
+### Get Friends For User
 
 URL:
 
@@ -988,6 +988,55 @@ Response body:
 `"FriendshipDoesntExist"` if you have no friends with that name.
 
 `"Ok"` upon success.
+
+---
+
+### Get Friend Messages
+
+URL:
+
+`/get_friend_messages`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+"my_friend_name"
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`"UserDoesNotExist"` if the group doesn't exist.
+
+```
+[
+    {
+        "message": "hello",
+        "time": "2021-04-24 08:14:36",
+        "username": "bob"
+    },
+    {
+        "message": "goodbye",
+        "time": "2021-04-24 08:14:46",
+        "username": "bob"
+    }
+]
+```
+
+...upon success. `time` is in UTC.
 
 ---
 
