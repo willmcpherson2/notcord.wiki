@@ -1040,6 +1040,43 @@ Response body:
 
 ---
 
+### Get Users In Voice
+
+URL:
+
+`/get_users_in_voice`
+
+Method:
+
+`POST`
+
+Content-Type:
+
+`application/json`
+
+Body:
+
+```
+{
+    "channel_name": "my_channel",
+    "group_name": "my_group"
+}
+```
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+```
+["bob", "rob", "alice"]
+```
+
+If the group or channel don't exist, the array will be empty.
+
+---
+
 ### Using cURL
 
 You can use cURL to send requests from the command line.
