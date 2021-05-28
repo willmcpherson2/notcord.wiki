@@ -212,9 +212,9 @@ Response body:
 
 `"UserDoesNotExist"` if the sent user does not exist.
 
-`"GroupDoesNotExist"` if the sent groupdoes not exist.
+`"GroupDoesNotExist"` if the sent group does not exist.
 
-`"UserNotInGroup"` if the sent groupdoes not exist.
+`"UserNotInGroup"` if the sent user is not member of the specified group.
 
 `"PermissionDenied"` if the logged-in user is not member of the specified group.
 
