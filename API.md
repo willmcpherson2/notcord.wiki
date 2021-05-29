@@ -864,6 +864,29 @@ Response body:
 `"Ok"` upon success.
 
 ---
+
+### Get Friend Requests
+
+URL:
+
+`/get_friend_requests`
+
+Method:
+
+`POST`
+
+Response Content-Type:
+
+`application/json`
+
+Response body:
+
+`"NotLoggedIn"` if no user is logged in.
+
+`["username", "username"]` names of those user asking to be friends upon success.
+
+---
+
 ### Process Friend Request
 
 URL:
