@@ -26,13 +26,6 @@ We're using "emk/rust" (that's its name on the Buildpack Registry):
 We are currently online at
 [notcord-heroku.herokuapp.com](https://notcord-heroku.herokuapp.com/)
 
-### Selenium
-
-Selenium lets you automate browser inputs. This means we can use it to test the
-user interface.
-
-[Selenium website](https://www.selenium.dev)
-
 ## Backend
 
 ### Rust
@@ -99,4 +92,20 @@ Bcrypt is a crate implementing the bcrypt password-hashing algorithm.
 
 ## Frontend
 
-TODO
+### Yarn
+
+Yarn is a package manager and build system for JavaScript.
+
+[Yarn website](https://yarnpkg.com)
+
+### React
+
+React is a JavaScript library for building user interfaces.
+
+[React website](https://reactjs.org)
+
+### Jest
+
+Jest is a JavaScript testing framework.
+
+[Jest website](https://jestjs.io)
