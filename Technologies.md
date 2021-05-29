@@ -24,7 +24,7 @@ We're using "emk/rust" (that's its name on the Buildpack Registry):
 [Example using Rocket](https://github.com/emk/rust-buildpack-example-rocket)
 
 We are currently online at
-[notcord-heroku.herokuapp.com](https://notcord-heroku.herokuapp.com/)
+[not-cord.herokuapp.com](https://not-cord.herokuapp.com)
 
 ## Backend
 
