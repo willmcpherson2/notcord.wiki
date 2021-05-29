@@ -17,11 +17,9 @@ Heroku is a deployment service.
 [Heroku documentation](https://devcenter.heroku.com/categories/reference)
 
 Heroku provides "buildpacks" which are basically default build configurations.
-We're using "emk/rust" (that's its name on the Buildpack Registry):
+We're using a custom buildpack:
 
-[emk/rust repository](https://github.com/emk/heroku-buildpack-rust)
-
-[Example using Rocket](https://github.com/emk/rust-buildpack-example-rocket)
+[notcord-buildpack](https://github.com/willmcpherson2/notcord-buildpack)
 
 We are currently online at
 [not-cord.herokuapp.com](https://not-cord.herokuapp.com)
